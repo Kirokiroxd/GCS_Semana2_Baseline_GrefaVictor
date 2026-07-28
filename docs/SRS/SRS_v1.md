@@ -5,6 +5,7 @@
 * **RF-002:** El sistema debe autenticar usuarios previamente registrados.
 * **RF-003:** El sistema debe permitir consultar la lista de productos disponibles.
 * **RF-004:** El sistema debe permitir actualizar la información del perfil del usuario.
+* **RF-007:** El sistema debe enviar un correo de bienvenida tras el registro del usuario.
 
 ## Requisitos No Funcionales (RNF)
 * **RNF-001 (Rendimiento):** El tiempo de respuesta del login debe ser menor a 2 segundos.
